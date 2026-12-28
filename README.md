@@ -1,30 +1,40 @@
 Credit Scoring and Default Prediction System
 
-Project Overview
+🚀 Live Demo
+
+The Credit Scoring and Default Prediction System is deployed using Streamlit.
+
+Live Application:
+https://codealphacreditscoring-dbwdkhwiwqk4rlyosa6xct.streamlit.app/
+
+📌 Project Overview
 
 This project is a Machine Learning-based Credit Default Prediction System developed using Python and Streamlit.
 
 It analyzes applicant financial information and predicts the possibility of credit default using Machine Learning algorithms.
 
-Features
+✨ Features
 
 - Dataset Analysis
 - Data Visualization
 - Logistic Regression Model
 - Random Forest Classifier
 - Model Performance Comparison
-- Classification Reports
 - Confusion Matrix
-- ROC Curve Analysis
 - Feature Importance Visualization
 - Interactive Credit Default Prediction
+- Default Probability Estimation
+- Risk Category Classification
+- Prediction History
+- CSV Bulk Prediction
+- PDF Prediction Report Generation
 
-Machine Learning Algorithms
+🤖 Machine Learning Algorithms
 
 1. Logistic Regression
 2. Random Forest Classifier
 
-Technologies Used
+🛠️ Technologies Used
 
 - Python
 - Pandas
@@ -33,8 +43,9 @@ Technologies Used
 - Matplotlib
 - Seaborn
 - Streamlit
+- ReportLab
 
-Input Features
+📊 Input Features
 
 - Age
 - Annual Income
@@ -42,7 +53,7 @@ Input Features
 - Credit Score
 - Employment Years
 
-Project Structure
+📁 Project Structure
 
 CodeAlpha_Credit_Scoring/
 │
@@ -55,7 +66,7 @@ CodeAlpha_Credit_Scoring/
 ├── requirements.txt
 └── README.md
 
-Installation and Execution
+⚙️ Installation and Execution
 
 1. Clone the repository
 
@@ -73,24 +84,21 @@ pip install -r requirements.txt
 
 streamlit run app.py
 
-Project Objective
+🏢 Internship Project
 
-The main objective is to use Machine Learning techniques to analyze financial data and predict potential credit default risk.
+- Organization: CodeAlpha
+- Domain: Machine Learning
+- Project: Credit Scoring Model
 
-Internship Project
-
-Organization: CodeAlpha
-Domain: Machine Learning 
-Project: Credit Scoring Model 
-
-
-Disclaimer
+⚠️ Disclaimer
 
 This project is developed for educational purposes. Predictions should not be treated as actual loan approval or financial decisions.
 
-Developed By
+👩‍💻 Developed By
 
 Angel Nagtilak
 
 B.Tech Computer Science and Engineering
+
+GitHub: https://github.com/angel-nagtilak/CodeAlpha_Credit_Scoring
 
