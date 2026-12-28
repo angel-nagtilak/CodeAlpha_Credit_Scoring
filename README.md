@@ -75,23 +75,23 @@ streamlit run app.py
 
 ## Project Screenshots
 
-### Home Dashboard
-![Home Dashboard](screenshots/home_dashboard.png.jpeg)
+### 1. Home Dashboard
+![Home Dashboard](home_dashboard.png.jpeg)
 
-### Dataset Analysis
-![Dataset Analysis](screenshots/dataset_analysis.png.jpeg)
+### 2. Dataset Analysis
+![Dataset Analysis](dataset_analysis.png.jpeg)
 
-### Data Visualization
-![Data Visualization](screenshots/data_visualization.png.jpeg)
+### 3. Data Visualization
+![Data Visualization](data_visualization.png.jpeg)
 
-### Model Performance
-![Model Performance](screenshots/model_performance.png.jpeg)
+### 4. Model Performance
+![Model Performance](model_performance.png.jpeg)
 
-### Feature Importance
-![Feature Importance](screenshots/feature_importance.png.jpeg)
+### 5. Feature Importance
+![Feature Importance](feature_importance.png.jpeg)
 
-### Credit Prediction
-![Credit Prediction](screenshots/credit_prediction.png.jpeg)
+### 6. Credit Prediction
+![Credit Prediction](credit_prediction.png.jpeg)
 
 Project Objective
 
