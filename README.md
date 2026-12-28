@@ -73,26 +73,6 @@ pip install -r requirements.txt
 
 streamlit run app.py
 
-## Project Screenshots
-
-### 1. Home Dashboard
-![Home Dashboard](home_dashboard.png.jpeg)
-
-### 2. Dataset Analysis
-![Dataset Analysis](dataset_analysis.png.jpeg)
-
-### 3. Data Visualization
-![Data Visualization](data_visualization.png.jpeg)
-
-### 4. Model Performance
-![Model Performance](model_performance.png.jpeg)
-
-### 5. Feature Importance
-![Feature Importance](feature_importance.png.jpeg)
-
-### 6. Credit Prediction
-![Credit Prediction](credit_prediction.png.jpeg)
-
 Project Objective
 
 The main objective is to use Machine Learning techniques to analyze financial data and predict potential credit default risk.
