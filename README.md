@@ -1,66 +1,46 @@
-Credit Scoring Model
+Credit Scoring and Default Prediction System
 
-Machine Learning-Based Credit Risk Prediction System
+Project Overview
 
-Overview
+This project is a Machine Learning-based Credit Default Prediction System developed using Python and Streamlit.
 
-The Credit Scoring Model is a Machine Learning project developed to analyze customer financial information and predict the likelihood of loan default.
+It analyzes applicant financial information and predicts the possibility of credit default using Machine Learning algorithms.
 
-The project implements classification algorithms to understand patterns in financial data and demonstrate a basic credit risk prediction workflow.
+Features
 
-Project Objectives
-
-- Analyze customer financial data.
-- Perform Exploratory Data Analysis (EDA).
-- Apply data preprocessing and feature scaling.
-- Train and evaluate Machine Learning classification models.
-- Compare model performance.
-- Develop a prediction system for new customer inputs.
-
-Technologies & Tools
-
-Technology| Purpose
-Python| Programming Language
-Pandas| Data Manipulation
-NumPy| Numerical Computing
-Matplotlib| Data Visualization
-Seaborn| Statistical Visualization
-Scikit-learn| Machine Learning
-VS Code| Development Environment
+- Dataset Analysis
+- Data Visualization
+- Logistic Regression Model
+- Random Forest Classifier
+- Model Performance Comparison
+- Classification Reports
+- Confusion Matrix
+- ROC Curve Analysis
+- Feature Importance Visualization
+- Interactive Credit Default Prediction
 
 Machine Learning Algorithms
 
 1. Logistic Regression
 2. Random Forest Classifier
 
-Dataset Description
+Technologies Used
 
-The dataset contains customer-related financial attributes:
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Seaborn
+- Streamlit
+
+Input Features
 
 - Age
 - Annual Income
 - Loan Amount
 - Credit Score
 - Employment Years
-- Default (Target Variable)
-
-Note: The current dataset is a small synthetic dataset created for learning and demonstration. It is not suitable for real-world credit risk assessment.
-
-Project Workflow
-
-1. Dataset Loading
-2. Data Understanding
-3. Exploratory Data Analysis
-4. Data Visualization
-5. Data Preprocessing
-6. Feature Scaling
-7. Model Training
-8. Model Evaluation
-9. Model Comparison
-10. Feature Importance Analysis
-11. Best Model Selection
-12. Model Serialization
-13. Credit Default Prediction
 
 Project Structure
 
@@ -68,41 +48,49 @@ CodeAlpha_Credit_Scoring/
 │
 ├── dataset/
 │   └── credit_data.csv
-│
+├── app.py
 ├── main.py
-├── requirements.txt
-├── README.md
 ├── credit_model.pkl
-└── scaler.pkl
+├── scaler.pkl
+├── requirements.txt
+└── README.md
 
-Installation & Execution
+Installation and Execution
 
 1. Clone the repository
 
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/angel-nagtilak/CodeAlpha_Credit_Scoring.git
 
-2. Install dependencies
+2. Open project folder
 
-python -m pip install -r requirements.txt
+cd CodeAlpha_Credit_Scoring
 
-3. Run the application
+3. Install dependencies
 
-python main.py
+pip install -r requirements.txt
 
-Key Learning Outcomes
+4. Run Streamlit application
 
-- Practical understanding of supervised Machine Learning.
-- Implementation of classification algorithms.
-- Data preprocessing and feature scaling.
-- Model evaluation and comparison.
-- Building a basic prediction pipeline.
+streamlit run app.py
+
+Project Objective
+
+The main objective is to use Machine Learning techniques to analyze financial data and predict potential credit default risk.
 
 Internship Project
 
 Organization: CodeAlpha
-Domain: Machine Learning with Python
-Project: Credit Scoring Model
+Domain: Machine Learning 
+Project: Credit Scoring Model 
+
 
 Disclaimer
 
-This project is developed for educational purposes only. Predictions generated using the sample dataset should not be used for actual financial, lending, or credit approval decisions.
+This project is developed for educational purposes. Predictions should not be treated as actual loan approval or financial decisions.
+
+Developed By
+
+Angel Nagtilak
+
+B.Tech Computer Science and Engineering
+
